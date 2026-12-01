@@ -1,7 +1,9 @@
 # AI vs Human Storytelling in YouTube Shorts
-
-Can AI-generated and human-made short-form stories be told apart from their transcripts alone?
+Can AI-generated and human-made short-form content be told apart from their transcripts alone?
 This project collects YouTube Shorts, transcribes them, keeps only the story videos, and trains a classifier to predict whether each story is AI-made or human-made.
+
+Tutor: Melissa
+Members: Amy, Cole, CK, Maya, TingTing
 
 ## How it works
 1. **Collect**: find videos with the YouTube API.
