@@ -36,4 +36,3 @@ Then run the notebooks in this order:
 |---|---|---|
 | Cross-validation (483 clips) | about 0.84 | 0.92 |
 | Videos of a theme the model has never seen | about 0.75 to 0.77 | about 0.92 |
-Cross-validated accuracy overstates real-world accuracy. The ranking (AUC) holds up on new videos, but the 0.5 cutoff works less well on them.
